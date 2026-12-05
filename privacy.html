@@ -121,6 +121,7 @@
     <a href="index.html" class="back-link">&larr; Back to Home</a>
     <h1>Privacy Policy</h1>
     <p class="subtitle">Smokeless – Quit Smoking &bull; Markó László</p>
+    <p>Data controller: Markó László, Hungary, 1172 Budapest, Ároktő street 5, lesliedev.help+smokeless@gmail.com. The App is intended for users aged 18 or older.</p>
 
     <h2>1. Introduction</h2>
     <p>Welcome to Smokeless ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, and share information when you use our mobile application.</p>
@@ -129,7 +130,11 @@
     <ul>
       <li><strong>User-Provided Data:</strong> Information you enter into the app, such as your username and habit tracking logs which is stored locally on your device.</li>
       <li><strong>Authentication Data:</strong> Account credentials or identifiers managed securely via Firebase Authentication.</li>
-      <li><strong>Device and Diagnostic Data:</strong> Automatic collection of crash logs, performance metrics, and device information (such as operating system and hardware identifiers) via Firebase Crashlytics.</li>
+      <li><strong>Diagnostic Data:</strong> Crash logs, device model, operating system and identifiers, linked to your app user ID, via Firebase Crashlytics.</li>
+      <li><strong>Reported AI content:</strong> If you report an AI summary, its text, date and your user ID are stored in Firebase Firestore.</li>
+      <li><strong>Network Data:</strong> Your IP address is visible to our providers, and to timeapi.io, worldtimeapi.org and google.com when the App checks the current time.</li>
+      <li><strong>Support emails:</strong> Your address and the content of your message.</li>
+      <li><strong>Photos:</strong> A picture you choose for the in-app frame stays on your device.</li>
       <li><strong>Purchase Data:</strong> Subscription statuses and transaction tokens processed securely through RevenueCat and the respective platform app stores (Apple App Store / Google Play Console).</li>
       <li><strong>AI Interaction Data (Optional):</strong> If you explicitly opt-in to use our AI-powered summary features, specific habit metrics are transmitted securely to the Google Gemini API to generate personalized insights.</li>
     </ul>
@@ -143,10 +148,18 @@
       <li>To process optional AI analyses only when triggered by your direct consent.</li>
     </ul>
 
+    <h2>Legal Bases and Retention</h2>
+    <ul>
+      <li>Account and subscriptions: performance of a contract (Art. 6(1)(b) GDPR). Kept until deletion; records required by law are kept for the statutory period.</li>
+      <li>AI summaries (health-related habit data): your explicit consent (Art. 6(1)(a) and 9(2)(a)).</li>
+      <li>Crash reports, time checks, abuse prevention and AI content reports: legitimate interest (Art. 6(1)(f)).</li>
+      <li>Support emails: legitimate interest.</li>
+    </ul>
+
     <h2>4. Third-Party Services</h2>
     <p>We do not sell your personal data. We utilize trusted third-party service providers that process data under strict compliance standards:</p>
     <ul>
-      <li><strong>Firebase (Google LLC):</strong> For backend authentication and crash reporting.</li>
+      <li><strong>Firebase (Google LLC):</strong> Authentication, Cloud Functions, Firestore database and crash reporting.</li>
       <li><strong>RevenueCat:</strong> For subscription infrastructure and receipt validation.</li>
       <li><strong>Google Gemini API:</strong> For optional artificial intelligence text generation based on your logs.</li>
     </ul>
@@ -159,7 +172,7 @@
     </p>
 
     <h2>5. International Data Transfers</h2>
-    <p>Because our infrastructure partners operate globally, your information may be transferred to and processed on servers located in the United States. All international data transfers from the EU or UK comply with legal frameworks utilizing the European Commission's Standard Contractual Clauses (SCCs) and certified data privacy frameworks.</p>
+    <p>Because our infrastructure partners operate globally, your information may be transferred to and processed on servers located in the United States. Where data leaves the EEA, we rely on our providers' data processing terms, including Standard Contractual Clauses or the EU–US Data Privacy Framework.</p>
 
     <h2>6. Data Security & Retention</h2>
     <p>We employ technical and organizational security measures, including encryption in transit, to protect your data. You retain full control over your data: you can clear local records or execute a complete account and data reset directly through the application's settings menu at any time.</p>
@@ -170,6 +183,8 @@
       <li>The right to access, update, or delete the data we hold about you.</li>
       <li>The right to withdraw consent for optional data processing features (such as AI integration) instantly within the app.</li>
       <li>The right to lodge a complaint with your local data protection supervisory authority.</li>
+      <li>The rights to rectification, restriction, objection and data portability.</li>
+      <li>Complaints in Hungary: NAIH (naih.hu).</li>
     </ul>
 
     <h2>8. Changes to This Policy</h2>
